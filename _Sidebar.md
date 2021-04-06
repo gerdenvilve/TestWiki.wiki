@@ -2,4 +2,4 @@ menu lateral
 
  [Home](Home) 
 
-[LocalPage](LocalPage]
+[LocalPage](LocalPage)
